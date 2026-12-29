@@ -20,21 +20,22 @@ enlarged 3×. The language-aware store update has been tested on desktop.
 | Main menu | VC3D game page |
 |---|---|
 | ![DeckDuo home](Cardputer/screens/deckduo/deckduo.png) | ![VC3D installation](Cardputer/screens/deckduo/vice.png) |
-| **Installation complete** | **RAM library** |
-| ![Installed](Cardputer/screens/deckduo/installed.png) | ![Vice City in BinDeck](Cardputer/screens/deckduo/deck-library.png) |
+| **Installation complete** | **Game selection** |
+| ![Installed](Cardputer/screens/deckduo/installed.png) | ![Vice City in DeckDuo](Cardputer/screens/deckduo/home-vc.png) |
 
 These four images were rendered on PC using the new firmware UI.
-[View all 28 DeckDuo screens](https://sanekaleskandrov.github.io/screenshots/)
+[Interactive DeckDuo menu](https://sanekaleskandrov.github.io/screenshots/)
 
 ## Install
 
 **Already have the VC3D data?** Copy [VC3D.bin](Firmware/VC3D.bin) to `/Firmware/`.
 Keep `/Games/VC/`, including `ramvc.sav`, `ped3d.bin`, `fx3d.bin` and `english.bin`.
-Eject the card, leave USB storage mode and open **BinDeck → VC3D.bin (RAM) → Enter twice**.
+Eject the card and leave USB storage mode. In DeckDuo 0.2 select Vice City
+with **W/S** and press **Enter**. In standalone BinDeck select **VC3D.bin** and press **Enter** twice.
 
 **New card?** In the [DeckDuo Game Store development build](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store),
-run DeckData on the PC with your own `reVC-ADV-BinDeck.zip` and
-`VC3D-BinDeck-Update.zip`. Select **GTA Vice City → Install** on the handheld.
+select **4 → GTA Vice City → Install**. GitHub is the default source for data.
+DeckData is optional for LAN transfers.
 The installer checks [41 files](VC3D.TXT) (about 414 MiB) and skips existing saves.
 **Verify** restores damaged files. The RAM application alone cannot run without
 the converted data. Do not write it to flash.

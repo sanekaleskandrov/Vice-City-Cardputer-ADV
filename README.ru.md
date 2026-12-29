@@ -18,23 +18,23 @@
 
 | Главное меню | Карточка VC3D |
 |---|---|
-| ![Главный экран DeckDuo](Cardputer/screens/deckduo/deckduo.png) | ![Установка VC3D](Cardputer/screens/deckduo/vice.png) |
-| **Установка завершена** | **Библиотека игр** |
-| ![Игра на карте](Cardputer/screens/deckduo/installed.png) | ![Vice City в BinDeck](Cardputer/screens/deckduo/deck-library.png) |
+| ![Главный экран DeckDuo](Cardputer/screens/deckduo/home-ru.png) | ![Установка VC3D](Cardputer/screens/deckduo/vice.png) |
+| **Установка завершена** | **Выбор игры** |
+| ![Игра на карте](Cardputer/screens/deckduo/installed.png) | ![Vice City в DeckDuo](Cardputer/screens/deckduo/ru-home-vc.png) |
 
 Эти четыре кадра получены на ПК из рендера новой прошивки.
-[Все 28 экранов DeckDuo](https://sanekaleskandrov.github.io/ru/screenshots/)
+[Интерактивное меню DeckDuo](https://sanekaleskandrov.github.io/ru/screenshots/)
 
 ## Установка
 
 **Если VC3D уже установлен**, скопируй [VC3D.bin](Firmware/VC3D.bin) в `/Firmware/`.
 Сохрани `/Games/VC/`, включая `ramvc.sav`, `ped3d.bin`, `fx3d.bin` и `english.bin`.
-Безопасно извлеки карту, выйди из режима USB-накопителя и выбери
-**BinDeck → VC3D.bin (RAM) → дважды Enter**.
+Безопасно извлеки карту и выйди из режима USB-накопителя. В DeckDuo 0.2 выбери
+Vice City через **W/S** и нажми **Enter**. В отдельном BinDeck выбери **VC3D.bin** и нажми **Enter** дважды.
 
 **На чистую карту** установи игру через [магазин тестовой сборки DeckDuo](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md).
-Запусти DeckData на ПК со своими архивами `reVC-ADV-BinDeck.zip` и
-`VC3D-BinDeck-Update.zip`. На устройстве выбери **GTA Vice City → Установить**.
+На устройстве выбери **4 → GTA Vice City → Установить**. По умолчанию ресурсы
+загружаются с GitHub. Для передачи по локальной сети есть DeckData.
 Магазин сверит [41 файл](VC3D.TXT) общим объёмом около 414 МиБ. Сохранение
 создаётся только при отсутствии. Кнопка **Проверить** восстанавливает повреждённые
 ресурсы. Один RAM-образ без данных не запустится. Во flash его записывать не нужно.
