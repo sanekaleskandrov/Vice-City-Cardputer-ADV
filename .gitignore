@@ -1,0 +1,13 @@
+*.zip
+*.sav
+*.cfg
+*.pcm
+*.bin
+!Firmware/VC3D.bin
+__pycache__/
+*.elf
+*.rgb
+*.dat
+*.pak
+*.exe
+*.log

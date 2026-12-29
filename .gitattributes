@@ -1,0 +1,3 @@
+*.TXT -text
+*.bin binary
+*.png binary
