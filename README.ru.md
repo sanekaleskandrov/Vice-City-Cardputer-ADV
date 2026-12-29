@@ -14,6 +14,17 @@
 Кадры сняты с экрана реального Cardputer ADV в диагностической сборке и увеличены
 втрое. Новая версия с автоматическим выбором языка проверена на ПК.
 
+## Новая прошивка DeckDuo
+
+| Главное меню | Карточка VC3D |
+|---|---|
+| ![Главный экран DeckDuo](Cardputer/screens/deckduo/deckduo.png) | ![Установка VC3D](Cardputer/screens/deckduo/vice.png) |
+| **Установка завершена** | **Библиотека игр** |
+| ![Игра на карте](Cardputer/screens/deckduo/installed.png) | ![Vice City в BinDeck](Cardputer/screens/deckduo/deck-library.png) |
+
+Эти четыре кадра получены на ПК из рендера новой прошивки.
+[Все 28 экранов DeckDuo](https://sanekaleskandrov.github.io/ru/screenshots/)
+
 ## Установка
 
 **Если VC3D уже установлен**, скопируй [VC3D.bin](Firmware/VC3D.bin) в `/Firmware/`.

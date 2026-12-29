@@ -15,6 +15,17 @@ textures and sound effects from a FAT32 microSD while you play.
 These are real Cardputer ADV framebuffer captures from a diagnostic build,
 enlarged 3×. The language-aware store update has been tested on desktop.
 
+## DeckDuo firmware preview
+
+| Main menu | VC3D game page |
+|---|---|
+| ![DeckDuo home](Cardputer/screens/deckduo/deckduo.png) | ![VC3D installation](Cardputer/screens/deckduo/vice.png) |
+| **Installation complete** | **RAM library** |
+| ![Installed](Cardputer/screens/deckduo/installed.png) | ![Vice City in BinDeck](Cardputer/screens/deckduo/deck-library.png) |
+
+These four images were rendered on PC using the new firmware UI.
+[View all 28 DeckDuo screens](https://sanekaleskandrov.github.io/screenshots/)
+
 ## Install
 
 **Already have the VC3D data?** Copy [VC3D.bin](Firmware/VC3D.bin) to `/Firmware/`.
